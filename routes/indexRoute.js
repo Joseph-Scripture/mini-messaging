@@ -32,7 +32,19 @@ const messages = [
   
 
 indexRoute.get('/', (req, res) => {
-    res.render('index', {messages:messages});
+    res.render('index', {title:"Mini MessageBoard",messages:messages});
 });
+
+indexRoute.get('/new', (req, res) => {
+    res.render('form')
+})
+
+
+indexRoute.post('/new', (req, res) => {
+    const message = req.body.message;
+    const authorName = req.body.authorName;
+    messages.push({text:message, user:authorName, added: date})
+    res.redirect('/')
+})
 
 module.exports = indexRoute;

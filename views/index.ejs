@@ -7,9 +7,13 @@
     <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
-    <h1>All Messages</h1>
+    
+    <h1><%= title %> </h1>
+    
     <div class="flex">
+        <a href="new">New Messages</a>
         <div class="container">
+
             <ul>
                 <% messages.forEach((message) => { %>
                     <li>

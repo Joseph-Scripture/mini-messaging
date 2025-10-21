@@ -33,3 +33,18 @@ li{
 li:hover{
     box-shadow: 0 0 10px  navy;
 }
+a{
+    
+    text-decoration: none;
+    padding: 1em 1.5em;
+    background-color: blue;
+    color: white;
+    transition: all 100ms ease-in;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.112rem;
+}
+a:hover{
+    background-color: white;
+    color: blue;
+}
